@@ -11,11 +11,9 @@ ISO/TC215/SC1は国際標準化機構(ISO)の保健医療情報に関する技�
 
 
 ## 委員会事務局
-- 日本HL7協会
 
-
-## 問合せ先
-
+日本HL7協会
+isotc215sc1jpsec+noreply@googlegroups.com
 
 
 
